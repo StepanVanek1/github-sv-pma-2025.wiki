@@ -1,0 +1,1 @@
+Logika aplikace (Kotlin)
