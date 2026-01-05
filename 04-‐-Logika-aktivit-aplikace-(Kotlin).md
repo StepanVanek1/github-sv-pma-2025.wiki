@@ -20,7 +20,7 @@ Tím je zajištěno, že každá hra a každý kvíz budou mít vždy přiřazen
 
 ## 2. QuestionActivity (Herní logika)
 
-Toto je nejdůležitější část aplikace, kde probíhá samotný kvíz. Aktivita funguje jako "stavový automat".
+Toto je nejdůležitější část aplikace, kde probíhá samotný kvíz.
 
 **Inicializace:**
 * Po spuštění přijme `QUIZ_ID`.
