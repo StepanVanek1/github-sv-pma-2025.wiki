@@ -103,26 +103,26 @@ SQL dotaz:
 Získání instance databáze a vložení nového kvízu:
 
 ```kotlin
-        binding.btnCreateQuiz.setOnClickListener {
-            lifecycleScope.launch {
-                val db = AppDatabaseInstance.getDatabase(requireContext())
-                val quizId = db.quizDao().insertQuiz(
-                    Quiz(
-                        name = "Nový kvíz",
-                        creatorId = UserManager.getUserId(requireContext()),
-                        createdAt = System.currentTimeMillis()
-                    )
-                )
+binding.btnCreateQuiz.setOnClickListener {
+    lifecycleScope.launch {
+        val db = AppDatabaseInstance.getDatabase(requireContext())
+        val quizId = db.quizDao().insertQuiz(
+            Quiz(
+                name = "Nový kvíz",
+                creatorId = UserManager.getUserId(requireContext()),
+                createdAt = System.currentTimeMillis()
+            )
+        )
 
-                val intent = Intent(requireContext(), QuizOverviewActivity::class.java)
-                intent.putExtra("QUIZ_ID", quizId)
-                startActivity(intent)
-            }
-        }
+        val intent = Intent(requireContext(), QuizOverviewActivity::class.java)
+        intent.putExtra("QUIZ_ID", quizId)
+        startActivity(intent)
+    }
+}
 ```
 
 ---
 
 # Kód databáze
 
-Celý kód, který byl použit pro práci s databází této aplikace, je vidět ve složce (Database, https://github.com/StepanVanek1/github-sv-pma-2025/tree/main/QuizGame/app/src/main/java/com/example/quizgame/database)
+Celý kód, který byl použit pro práci s databází této aplikace, je vidět ve složce [Database](https://github.com/StepanVanek1/github-sv-pma-2025/tree/main/QuizGame/app/src/main/java/com/example/quizgame/database)
