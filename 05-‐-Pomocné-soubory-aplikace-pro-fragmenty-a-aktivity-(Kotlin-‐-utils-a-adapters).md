@@ -1,0 +1,1 @@
+05 - Pomocné soubory aplikace pro fragmenty a aktivity (Kotlin - utils a adapters)
