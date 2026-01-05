@@ -1,5 +1,3 @@
-# Databáze aplikace (RoomDB)
-
 Aplikace využívá **Room Database** (nadstavba nad SQLite) pro ukládání dat přímo v telefonu.
 Databáze nese název `app_database` a aktuální verze schématu je **4**.
 
