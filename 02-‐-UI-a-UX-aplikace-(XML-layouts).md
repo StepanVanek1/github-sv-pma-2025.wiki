@@ -29,7 +29,7 @@ Aplikace využívá primárně svěží odstíny **Cyan**.
 ### 2. Vizuální styly (Drawables)
 Prvky uživatelského rozhraní mají definované specifické chování:
 * **Tlačítka výběru (Radio Buttons):** Mění svůj vzhled (barvu výplně a obrysu) podle toho, zda jsou vybrána či nikoliv.
-* **Karty a Kontejnery:** Využívají jemný lineární gradient (přechod z Cyan do bílé), což dodává aplikaci moderní vzhled.
+* **Karty a Kontejnery:** Využívají jemný lineární gradient (přechod z Cyan do bílé).
 * **Ikony:** Aplikace využívá vektorovou grafiku pro ostré zobrazení na všech typech displejů.
 
 ---
@@ -57,7 +57,7 @@ Pro seznamy (RecyclerView) jsou využívány opakovaně použitelné komponenty 
 | Komponenta | Použití | Popis |
 | :--- | :--- | :--- |
 | `quiz_component` | Seznam kvízů | Karta reprezentující jeden kvíz. Obsahuje název, jméno autora a akční tlačítka (Hrát, Upravit, Smazat). |
-| `question_component` | Detail kvízu | Karta otázky v editoru. Zobrazuje znění otázky a zvýrazněnou správnou odpověď. |
+| `question_component` | Detail kvízu | Karta otázky v editoru. Zobrazuje znění otázky, zvýrazněnou správnou odpověď a tlačítko editace a smazání. |
 | `past_game_component` | Historie/Profil | Řádek historie zobrazující výsledek hry, jméno hráče a čas odehrání. |
 | `quiz_results_component` | Konec hry | Souhrnná karta, která se zobrazuje na stránce s žebříčkem a sdružuje výsledky her po dané kvízy. |
 
