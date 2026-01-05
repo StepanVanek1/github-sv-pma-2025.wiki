@@ -78,7 +78,7 @@ Kromě standardního vytváření, editování a mazání obsahují DAO tyto spe
 ### QuestionDao
 **Generování špatných odpovědí:**
 * Funkce vybírá náhodně 2 odpovědi z jiných otázek v databázi, aby se použily jako špatné možnosti v kvízu.
-SQL dotaz:
+SQL dotaz: 
 `SELECT correctAnswer FROM question WHERE id != :excludeQuestionId ORDER BY RANDOM() LIMIT 2`
 
 ### GameDao
