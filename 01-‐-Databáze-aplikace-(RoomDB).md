@@ -20,7 +20,7 @@ Jedním z nejlepších začátků je navržení struktury databáze. Proto je zd
 * **Game (Hra)**
     * Spojuje **User** (N:1) a **Quiz** (N:1) a ukládá výsledek.
 * **Question (Otázka v kvízu)**
-    * Je obsažena v kvízu (N:1)
+    * Je obsažena v **Quiz** (N:1)
 
 ---
 
@@ -56,7 +56,7 @@ Konkrétní otázky přiřazené ke kvízu.
 | `quizId` | Long | Cizí klíč (odkazuje na Quiz.id) |
 | `question` | String | Znění otázky |
 | `correctAnswer` | String | Text správné odpovědi |
-| `multipleChoice`| Boolean | Typ otázky (Ano/Ne nebo výběr) |
+| `multipleChoice`| Boolean | Typ otázky (Volná odpověď či výběr) |
 
 ### 4. Tabulka `game`
 Záznam o odehrané hře (skóre).
@@ -119,6 +119,7 @@ Získání instance databáze a vložení nového kvízu:
                 startActivity(intent)
             }
         }
+```
 
 ---
 
