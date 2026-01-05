@@ -11,7 +11,7 @@ Logika je rozdělena do 4 hlavních fragmentů, které odpovídají navigačním
 **Účel:** Vstupní brána do aplikace (Landing page).
 
 Tento fragment obsahuje logiku pro **rychlé vytvoření nového kvízu**. Celý proces po kliknutí na tlačítko probíhá v několika krocích:
-1.  **Vytvoření záznamu:** Aplikace asynchronně vloží do databáze nový kvíz s výchozím názvem "Nový kvíz" a aktuálním časem vytvoření.
+1.  **Vytvoření záznamu:** Aplikace asynchronně vloží do databáze nový kvíz s výchozím názvem "Nový kvíz", aktuálním časem vytvoření a id uživatele.
 2.  **Získání ID:** Databáze vrátí unikátní ID tohoto nového kvízu.
 3.  **Přesměrování:** Uživatel je okamžitě přesměrován do editoru (QuizOverviewActivity), kam je předáno získané ID, aby mohl začít kvíz upravovat.
 
@@ -24,7 +24,7 @@ Tento fragment slouží jako hlavní rozcestník pro hráče a obsahuje následu
 * **Obsluha akcí:** Fragment předává adaptéru instrukce, co se má stát po kliknutí na tlačítka:
     * **Play:** Spustí aktivitu pro hraní hry.
     * **Edit:** Spustí editor (pouze pokud je uživatel autorem).
-    * **Delete:** Smaže kvíz z databáze a okamžitě aktualizuje seznam na obrazovce.
+    * **Delete:** Smaže kvíz z databáze a okamžitě aktualizuje seznam na obrazovce (opět pouze pokud je uživatel autorem).
 
 ### 3. LeaderboardFragment
 **Účel:** Globální žebříček výsledků.
@@ -32,7 +32,7 @@ Tento fragment slouží jako hlavní rozcestník pro hráče a obsahuje následu
 Zde se nachází komplexnější logika pro zpracování dat, protože fragment nezobrazuje jen prostý seznam, ale **seskupuje výsledky podle kvízů**.
 
 **Postup zpracování dat:**
-1.  Aplikace načte historii všech odehraných her seřazenou podle nejvyššího skóre.
+1.  Aplikace načte historii všech odehraných her seřazené podle nejvyššího skóre.
 2.  Zároveň načte informace o kvízech, aby mohla zobrazit jejich názvy.
 3.  Výsledky jsou následně programově rozděleny do sekcí. Každá sekce představuje jeden kvíz a obsahuje seznam hráčů, kteří jej hráli, seřazený od nejlepšího po nejhoršího.
 4.  Pokud zatím nebyla odehrána žádná hra, zobrazí se informace o prázdném žebříčku.
