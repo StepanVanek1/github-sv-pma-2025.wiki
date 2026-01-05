@@ -37,7 +37,7 @@ Reprezentuje uživatele aplikace (hráče i tvůrce).
 | `name` | String | Jméno uživatele |
 
 ### 2. Tabulka `quiz`
-Kvíz je vytvořen konkrétním uživatelem a dále odehrát dalšími uživately.
+Kvíz je vytvořen konkrétním uživatelem a dále odehrát dalšími uživateli.
 
 | Sloupec | Typ | Popis |
 | :--- | :--- | :--- |
